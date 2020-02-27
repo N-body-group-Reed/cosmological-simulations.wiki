@@ -4,29 +4,29 @@
 
 ### STAR FORMATION (SF)
 
-bStarForm = 0
+_bStarForm_ = 0
 
 "b" indicates binary, i.e. 0 indicates that SF is turned off.
 
-dOverDenMin = 20
+_dOverDenMin_ = 20
 
 "d" indicates a non-integer number.  More work needs to be done to explain the meaning of this option and a benchmark for its value
 
-dPhysDenMin = 0.1
+_dPhysDenMin_ = 0.1
 
 "d" indicates a non-integer number.  More work needs to be done to explain the meaning of this option and a benchmark for its value
 
-dStarEff    = 0.3333
+_dStarEff_    = 0.3333
 
 "d" indicates a non-integer number.  More work needs to be done to explain the meaning of this option and a benchmark for its value
 
 ### FEEDBACK
 
-bFeedBack = 0
+_bFeedBack_ = 0
 
 "b" indicates binary, i.e. 0 indicates that stellar feedback (versus AGN feedback) is turned off.
 
-achIMF    = Kroupa01
+_achIMF_    = Kroupa01
 
 "ach" prefix has a specific meaning, but more work needs to be done to explain it.  IMF means initial mass function. The values for this option are labeled with the names of papers.  More papers can be found in the code "feedback.cpp." Other IMFs are:
 
@@ -34,9 +34,9 @@ achIMF    = Kroupa01
 
      Chabrier
 
-iNSNIIQuantum = 0
+_iNSNIIQuantum_ = 0
 
-"d" indicates a non-integer number.  More work needs to be done to explain the meaning of this option and a benchmark for its value
+"i" indicates an integer.  More work needs to be done to explain the meaning of this option and a benchmark for its value
 
 dESN = 1e+50
 
@@ -44,12 +44,12 @@ dESN = 1e+50
 
 More work needs to be done to explain the meaning of this option and a benchmark for its value
 
-bSmallSNSmooth = 1
+_bSmallSNSmooth_ = 1
 
 SN stands for supernovae.
 
 More work needs to be done to explain the meaning of this option.
 
-bShortCoolShutoff = 0
+_bShortCoolShutoff_ = 0
 
 More work needs to be done to explain the meaning of this option.
