@@ -2,6 +2,9 @@
 
 ## that are not on the N-body Shop ChaNGa wiki
 
+Below italics indicate the ChaNGa option.
+
+
 ### STAR FORMATION (SF)
 
 _bStarForm_ = 0
